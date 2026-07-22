@@ -1,6 +1,6 @@
 # Hi, I'm Rabia Avcı 👋
 
-I am a 4th-year Computer Engineering student at Çukurova University, interested in developing practical solutions using artificial intelligence, machine learning and software engineering.
+I am a 3th-year Computer Engineering student at Çukurova University, interested in developing practical solutions using artificial intelligence, machine learning and software engineering.
 
 ## About Me
 
