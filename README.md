@@ -12,6 +12,7 @@
 - 🤖 Building AI and data-driven software solutions
 - 🧠 Working with Deep Learning, YOLO and Computer Vision
 - 🌱 Currently exploring LLMs, RAG and agentic systems
+- 🏆 TEKNOFEST finalist and TÜBİTAK 2209-A researcher
 
 ## 🛠️ Tech
 
