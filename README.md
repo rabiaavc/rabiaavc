@@ -1,60 +1,29 @@
+<div align="center">
+
 # Hi, I'm Rabia Avcı 👋
 
-I am a 3th-year Computer Engineering student at Çukurova University, interested in developing practical solutions using artificial intelligence, machine learning and software engineering.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;AI+%7C+Computer+Vision+%7C+Machine+Learning;Turning+real-world+problems+into+software)](https://git.io/typing-svg)
 
-## About Me
+</div>
 
-* 🤖 Interested in Artificial Intelligence, Machine Learning and Computer Vision
-* 💻 Developing projects with Python, C++ and modern AI frameworks
-* 🚀 Experienced in multidisciplinary research and competition projects
-* 📊 Interested in data analysis, model evaluation and real-world AI applications
-* 📚 Currently learning about LLMs, RAG systems, agentic workflows and cloud technologies
+## 👩‍💻 About Me
 
-## Technical Interests
+- 🎓 4th-year Computer Engineering student at Çukurova University
+- 🤖 Building AI and data-driven software solutions
+- 🧠 Working with Deep Learning, YOLO and Computer Vision
+- 🌱 Currently exploring LLMs, RAG and agentic systems
 
-* Computer Vision and Object Detection
-* Machine Learning and Deep Learning
-* Natural Language Processing
-* Time-Series Forecasting
-* Data Science
-* LLM and RAG Applications
-* C++ and Qt Development
+## 🛠️ Tech
 
-## Technologies
+`Python` · `C++` · `PyTorch` · `YOLO` · `OpenCV` · `FastAPI` · `Pandas` · `Git`
 
-**Languages:** Python, C++, C, SQL, Kotlin, Swift
+## 🚀 Featured Projects
 
-**AI & Data Science:** PyTorch, Scikit-learn, YOLO, OpenCV, Pandas, NumPy, MediaPipe
+- 🌍 [Seismic Activity Monitoring Platform](https://github.com/rabiaavc/seismic-activity-monitoring-platform)
+- 🚗 AI-Based Smart Road Safety System
+- 📡 Deep Learning-Based 5G Positioning
+- 💧 Seyhan Dam Water-Level Forecasting
 
-**Software Development:** FastAPI, Qt, Git, GitHub, CMake, REST APIs
+## 📫 Connect
 
-## Selected Project Experience
-
-### AI-Based Smart Road Safety System
-
-Contributed to the development of a YOLO-based smart road safety solution involving object detection, driver behaviour analysis, dataset preparation, synthetic data generation and model evaluation.
-
-The project qualified for the final stage of TEKNOFEST 2026.
-
-### Deep Learning-Based 5G Positioning
-
-Worked on deep learning models using 5G network measurements for positioning. The project reached the TEKNOFEST finals.
-
-### Seyhan Dam Water-Level Forecasting
-
-Contributed to an accepted TÜBİTAK 2209-A research project focused on forecasting future dam occupancy levels using machine learning and time-series models.
-
-### Seismic Behaviour Monitoring Platform
-
-Developed a data-driven platform for analysing spatial anomalies and temporal patterns in seismic activity.
-
-## Featured Repositories
-
-* [Seismic Behaviour Monitoring Platform](https://github.com/rabiaavc/Sismik-Davran-zleme-Platformu)
-* [Machine Learning Studies](https://github.com/rabiaavc/Machine_Learning)
-* [Natural Language Processing Studies](https://github.com/rabiaavc/NLP_Notes_Projects)
-* [UAV Studies and Experiments](https://github.com/rabiaavc/UAV_Notes_Codes)
-
-## Current Focus
-
-I aim to develop end-to-end solutions that combine artificial intelligence and software engineering, from data preparation and model development to performance evaluation and software integration.
+[LinkedIn](linkedin.com/in/rabia-avcı-89705a29a) · [Email](mailto:rabiaavci337@gmail.coms)
