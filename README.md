@@ -1,52 +1,103 @@
 
+<!-- ==================== HEADER ==================== -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4338CA,100:0891B2&height=220&section=header&text=Rabia%20Avcı&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Artificial%20Intelligence&descAlignY=60&descSize=17" width="100%"/>
+<img src="./assets/neural-intelligence.svg"
+     width="100%"
+     alt="Rabia Avcı — Engineering Intelligence"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1500&color=818CF8&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%26+Machine+Learning;Computer+Vision+%26+Deep+Learning;LLMs+%26+Intelligent+Systems;Building+solutions+for+real-world+problems)](https://git.io/typing-svg)
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rabia-avcı-89705a29a)
-[![Email](https://img.shields.io/badge/Email-4338CA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rabiaavci337@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rabiaavc)
+<a href="https://www.linkedin.com/in/rabia-avcı-89705a29a">
+  LinkedIn
+</a>
+&nbsp; · &nbsp;
+<a href="mailto:rabiaavci337@gmail.com">
+  Email
+</a>
+&nbsp; · &nbsp;
+Türkiye
 
 </div>
 
+<!-- ==================== ABOUT ==================== -->
+
 ## 01 / About Me
 
-I'm a senior Computer Engineering student at Çukurova University, passionate about building intelligent systems that solve real-world engineering problems.
+I'm a final-year Computer Engineering student at Çukurova University, passionate about artificial intelligence and research-driven engineering.
 
-My interests lie at the intersection of artificial intelligence, computer vision, natural language processing and next-generation communication systems.
+I focus on developing intelligent systems that bridge academic research and real-world applications, with a particular interest in computer vision, large language models, time series forecasting and intelligent communication systems.
 
-- Currently exploring LLMs, RAG and agentic systems
-- Developing AI-powered and data-driven software solutions
-- Interested in applied AI research and intelligent communication systems
-- Open to research, engineering and international collaboration opportunities
+Open to research collaborations, AI engineering opportunities and international experiences.
 
-## 02 / Achievements
+<!-- ==================== RESEARCH ==================== -->
 
-| Year | Achievement |
-|:---:|:---|
-| 2026 | TEKNOFEST — 4th Place in Türkiye |
-| 2026 | TEKNOFEST — Best Application Architecture Award |
-| 2025 | TEKNOFEST — Best Report and Presentation Award |
-| 2025 | TÜBİTAK 2209-A — Undergraduate Research Project |
+## 02 / Research Interests
 
-## 03 / Experience
-
-| Organization | Focus Area |
-|:---|:---|
-| **Turkcell** | Data Engineering, LLMs & Analytics |
-| **TÜBİTAK SAGE** | Software Testing & C++ Development |
-| **HAVELSAN SUIT** | AI-Supported Dynamic Time Slot Allocation |
-| **TÜBİTAK 2209-A** | Time Series Forecasting & Research |
-
-## 04 / Featured Projects
-
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### POLARIS
+### Artificial Intelligence
+
+Machine Learning & Deep Learning
+
+</td>
+<td width="50%" valign="top">
+
+### Computer Vision
+
+Object Detection & Image Recognition
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### LLM Engineering
+
+Natural Language Processing, RAG & Agentic Systems
+
+</td>
+<td width="50%" valign="top">
+
+### Time Series Forecasting
+
+Predictive Modeling & Data Analysis
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Intelligent Networks
+
+5G, Wireless Communication & Localization
+
+</td>
+<td width="50%" valign="top">
+
+### Data Science
+
+Data Analytics & Intelligent Applications
+
+</td>
+</tr>
+</table>
+
+<!-- ==================== PROJECTS ==================== -->
+
+## 03 / Featured Projects
+
+<table width="100%">
+
+<tr>
+<td width="50%" valign="top">
+
+### [POLARIS](https://github.com/rabiaavc/polaris-ai-pipeline-lab)
 
 **AI-Powered Smart Road Safety**
 
@@ -54,7 +105,9 @@ Computer vision and deep learning-based vehicle and driver analysis system.
 
 `YOLO` `Computer Vision` `5G`
 
-**TEKNOFEST 2026 — 4th Place**
+TEKNOFEST 2026 — 4th Place
+
+Best Application Architecture Award
 
 </td>
 <td width="50%" valign="top">
@@ -65,12 +118,15 @@ Computer vision and deep learning-based vehicle and driver analysis system.
 
 Position estimation using 5G signal measurements and machine learning algorithms.
 
-`Machine Learning` `5G` `Python`
+`Python` `Machine Learning` `5G`
 
-**Best Report and Presentation Award**
+TEKNOFEST 2025
+
+Best Report & Presentation Award
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -82,7 +138,7 @@ Time series forecasting using hydrological and meteorological data.
 
 `Prophet` `TimesFM` `Python`
 
-**TÜBİTAK 2209-A Research Project**
+TÜBİTAK 2209-A Research Project
 
 </td>
 <td width="50%" valign="top">
@@ -91,102 +147,246 @@ Time series forecasting using hydrological and meteorological data.
 
 **Applied Natural Language Processing**
 
-Experiments on information extraction, style transfer and long-document summarization.
+Experimental studies on local large language models.
 
 `Ollama` `LLMs` `NLP`
 
+- [Information Extraction](https://github.com/rabiaavc/NLP-Project-1)
+- [Academic Style Transfer](https://github.com/rabiaavc/llm-paraphrasing)
+- [Long Document Summarization](https://github.com/rabiaavc/NLP-Project-III-Long-Document-Summarization)
+
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### Dynamic Slot Allocation
+### SIRIUS
 
-**AI-Supported Communication Systems**
+**Natural Language Analytics**
 
-Reinforcement learning-based dynamic time slot allocation research.
+LLM-powered natural language to SQL analytics and data visualization.
 
-`Q-Learning` `TDMA` `Python`
-
-**HAVELSAN SUIT Graduation Project**
+`LLM` `RAG` `SQL` `React`
 
 </td>
 <td width="50%" valign="top">
 
-### Seismic Activity Monitoring
+### [Global EV Dashboard](https://github.com/rabiaavc/global-electric-vehicle-dashboard)
+
+**Electric Vehicle Data Analytics**
+
+Exploratory data analysis, interactive visualization and predictive modeling.
+
+`Data Science` `Machine Learning`
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" valign="top">
+
+### [Seismic Activity Monitoring](https://github.com/rabiaavc/seismic-activity-monitoring-platform)
 
 **Data-Driven Monitoring Platform**
 
-Software platform for monitoring seismic activity.
+Software platform for monitoring and analyzing seismic activity.
 
-[Explore Repository](https://github.com/rabiaavc/seismic-activity-monitoring-platform)
+`Software Engineering` `Data Visualization`
+
+</td>
+</tr>
+
+</table>
+
+<!-- ==================== EXPERIENCE ==================== -->
+
+## 04 / Experience & Research
+
+<table width="100%">
+<tr>
+
+<td width="50%" valign="top">
+
+### Turkcell
+
+**Data Warehouse & AI Internship**
+
+August — September 2026
+
+Data engineering, LLM applications, analytics and enterprise data systems.
+
+</td>
+
+<td width="50%" valign="top">
+
+### TÜBİTAK SAGE
+
+**Software Test Internship**
+
+June — July 2026
+
+Software testing, desktop application development and C++/Qt.
+
+</td>
+
+</tr>
+
+<tr>
+<td colspan="2" valign="top">
+
+### TÜBİTAK 2209-A
+
+**Undergraduate Research Project Lead**
+
+Reservoir water-level forecasting using time series models and hydrometeorological data.
 
 </td>
 </tr>
 </table>
 
-## 05 / Technical Arsenal
+<!-- ==================== ACHIEVEMENTS ==================== -->
 
-<div align="center">
+## 05 / Achievements
 
-**Programming Languages**
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js&theme=dark" />
+### TEKNOFEST 2026
 
-**Artificial Intelligence & Data Science**
+**4th Place in Türkiye**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
+Best Application Architecture Award
 
-<br/>
+5G & AI Smart Road Safety
 
-![YOLO](https://img.shields.io/badge/YOLO-4338CA?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)
-![Ollama](https://img.shields.io/badge/Ollama-0F172A?style=flat-square)
+Team Captain — POLARIS
 
-**Software Development & Tools**
+</td>
 
-<img src="https://skillicons.dev/icons?i=fastapi,react,git,github,linux,vscode,qt&theme=dark" />
+<td width="50%" valign="top">
 
-</div>
+### TEKNOFEST 2025
 
-## 06 / Research Interests
+**Best Report & Presentation Award**
 
-```text
-Artificial Intelligence
-├── Computer Vision & Deep Learning
-├── Natural Language Processing
-│   ├── Large Language Models
-│   ├── Retrieval-Augmented Generation
-│   └── Agentic Systems
-├── Time Series Forecasting
-└── Intelligent Communication Systems
-    ├── 5G & Localization
-    └── Reinforcement Learning
-```
+5G Positioning Competition
 
-## 07 / GitHub Activity
+14 finalists out of 343 teams
+
+Final Design Report Score: 94/100
+
+</td>
+</tr>
+</table>
+
+<!-- ==================== TECHNICAL TOOLKIT ==================== -->
+
+## 06 / Technical Toolkit
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp&theme=dark"
+       alt="Python and C++"/>
+</p>
+
+`SQL`
+
+### Artificial Intelligence & Machine Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark"
+       alt="AI and Machine Learning Tools"/>
+</p>
+
+`YOLO` `MediaPipe` `Ollama` `Pandas` `NumPy`
+
+### Software Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,react,qt,git,github&theme=dark"
+       alt="Software Development Tools"/>
+</p>
+
+`Oracle` `REST APIs`
+
+### Research & Engineering
+
+`Computer Vision` `Deep Learning` `NLP`
+
+`Time Series Forecasting` `LLM Evaluation`
+
+`Retrieval-Augmented Generation` `Data Analytics`
+
+<!-- ==================== CURRENT WORK ==================== -->
+
+## 07 / Currently Working On
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### Seyhan Dam Forecasting
+
+Time series modeling, hydrological data analysis and reservoir level prediction.
+
+</td>
+<td width="50%" valign="top">
+
+### Local LLM Research
+
+Model evaluation, inference optimization and context window management.
+
+</td>
+</tr>
+</table>
+
+<!-- ==================== ACTIVITY ==================== -->
+
+## 08 / GitHub Activity
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rabiaavc&show_icons=true&theme=tokyonight&hide_border=true">
-  <img src="https://github-readme-stats.vercel.app/api?username=rabiaavc&show_icons=true&theme=default&hide_border=true" height="165">
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api?username=rabiaavc&show_icons=true&theme=transparent&title_color=818cf8&icon_color=818cf8&text_color=cbd5e1&hide_border=true">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=rabiaavc&show_icons=true&theme=default&title_color=6366f1&icon_color=6366f1&hide_border=true"
+    height="165"
+    alt="GitHub Statistics"/>
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rabiaavc&layout=compact&theme=tokyonight&hide_border=true">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rabiaavc&layout=compact&theme=default&hide_border=true" height="165">
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rabiaavc&layout=compact&theme=transparent&title_color=818cf8&text_color=cbd5e1&hide_border=true">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=rabiaavc&layout=compact&theme=default&title_color=6366f1&hide_border=true"
+    height="165"
+    alt="Most Used Languages"/>
 </picture>
 
 </div>
 
-<div align="center">
+<!-- ==================== CONTACT ==================== -->
+
+## 09 / Let's Connect
+
+I'm open to research collaborations, AI engineering opportunities and meaningful projects.
+
+[LinkedIn](https://www.linkedin.com/in/rabia-avcı-89705a29a)
+&nbsp; · &nbsp;
+[Email](mailto:rabiaavci337@gmail.com)
+
+<!-- ==================== FOOTER ==================== -->
 
 ---
 
-*Exploring intelligent systems. Engineering meaningful solutions.*
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4338CA,100:0891B2&height=100&section=footer" width="100%"/>
+*Research. Develop. Innovate.*
 
 </div>
