@@ -1,19 +1,25 @@
 
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300">
+
   <defs>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#818cf8" opacity=".15"/>
     </pattern>
+
     <radialGradient id="glow">
-      <stop offset="0%" stop-color="#312e81" stop-opacity=".4"/>
+      <stop offset="0%" stop-color="#4338ca" stop-opacity=".5"/>
       <stop offset="100%" stop-color="#080e1a" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
   <rect width="960" height="300" rx="16" fill="#080e1a"/>
   <rect width="960" height="300" rx="16" fill="url(#dots)"/>
-  <ellipse cx="790" cy="150" rx="230" ry="150" fill="url(#glow)"/>
 
+  <ellipse cx="790" cy="150" rx="230" ry="150" fill="url(#glow)">
+    <animate attributeName="cx" values="730;810;730" dur="9s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Neural network connections -->
   <g stroke="#818cf8" stroke-width="1.2" fill="none" opacity=".5">
     <path d="M620 50L740 90 680 170 820 220"/>
     <path d="M740 90L860 40 910 140 820 220"/>
@@ -25,6 +31,7 @@
     <path d="M680 170L810 150"/>
   </g>
 
+  <!-- Neural nodes -->
   <g fill="#a5b4fc">
     <circle cx="620" cy="50" r="4"/>
     <circle cx="740" cy="90" r="6"/>
@@ -36,16 +43,56 @@
     <circle cx="810" cy="150" r="6"/>
   </g>
 
-  <circle cx="740" cy="90" r="8" stroke="#818cf8" fill="none">
-    <animate attributeName="r" values="8;20;8" dur="5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values=".6;.1;.6" dur="5s" repeatCount="indefinite"/>
-  </circle>
+  <!-- Animated data particles -->
+  <g fill="#e0e7ff">
+    <circle r="4">
+      <animateMotion path="M620 50L740 90 810 150 910 140 860 40 740 90 620 50"
+        dur="7s" repeatCount="indefinite"/>
+    </circle>
 
+    <circle r="3.5">
+      <animateMotion path="M600 245L680 170 740 90 860 40 810 150 680 170 600 245"
+        dur="9s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="3">
+      <animateMotion path="M680 170L820 220 810 150 680 170"
+        dur="5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Pulsing nodes -->
+  <g stroke="#818cf8" fill="none">
+    <circle cx="740" cy="90" r="8">
+      <animate attributeName="r" values="8;22;8" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".7;0;.7" dur="3s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="810" cy="150" r="8">
+      <animate attributeName="r" values="8;20;8" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".6;0;.6" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Typography -->
   <g font-family="Arial, Helvetica, sans-serif">
     <rect x="48" y="35" width="32" height="3" rx="1.5" fill="#818cf8"/>
-    <text x="48" y="65" font-size="15" letter-spacing="4" fill="#818cf8">ENGINEERING INTELLIGENCE</text>
-    <text x="44" y="140" font-size="68" font-weight="700" fill="#f8fafc">Rabia Avcı</text>
-    <text x="48" y="181" font-size="23" fill="#a5b4fc">Computer Engineering / AI &amp; ML</text>
-    <text x="48" y="244" font-size="19" letter-spacing="1" fill="#94a3b8">Research. Develop. Innovate.</text>
+
+    <text x="48" y="65" font-size="15" letter-spacing="4" fill="#818cf8">
+      ENGINEERING INTELLIGENCE
+    </text>
+
+    <text x="44" y="140" font-size="68" font-weight="700" fill="#f8fafc">
+      Rabia Avcı
+    </text>
+
+    <text x="48" y="181" font-size="23" fill="#a5b4fc">
+      Computer Engineering / AI &amp; ML
+    </text>
+
+    <text x="48" y="244" font-size="19" letter-spacing="1" fill="#94a3b8">
+      Research. Develop. Innovate.
+    </text>
   </g>
+
 </svg>
