@@ -11,7 +11,6 @@
 &nbsp; · &nbsp;
 <a href="mailto:rabiaavci337@gmail.com">Email</a>
 &nbsp; · &nbsp;
-Türkiye
 
 </div>
 
